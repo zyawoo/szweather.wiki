@@ -1,1 +1,1 @@
-Welcome to the szweather wiki
+#Welcome to the szweather wiki!#
